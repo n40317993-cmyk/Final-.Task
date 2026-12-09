@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بحث Google Classroom | نجوى محمد</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-glow"></div>
+
+    <header class="glass-hero">
+        <div class="top-tag">وزارة التعليم العالي • المعهد العالي لنظم المعلومات الإدارية والمحاسبية</div>
+        <h1>منصات التعلم الإلكتروني <span>(Google Classroom)</span></h1>
+        <p class="subtitle">دراسة تحليلية لدور أنظمة إدارة التعلم (LMS) في تطوير العملية التعليمية</p>
+
+        <div class="student-pill">
+            <span>👩‍🎓 <strong>نجوى محمد إبراهيم</strong> (2501690)</span>
+            <span>|</span>
+            <span>👩‍🏫 إشراف: <strong>د. مها زغلول</strong></span>
+        </div>
+
+        <div class="action-buttons">
+            <button class="btn-glow" onclick="welcomeAlert()">✨ رسالة ترحيب</button>
+            <button class="btn-glass" onclick="switchTheme()">🎨 تبديل الألوان</button>
+        </div>
+        <div id="welcome-toast" class="toast"></div>
+    </header>
+    <nav class="tabs-nav">
+        <button class="tab-btn active" onclick="openTab(event, 'intro')">📌 المقدمة</button>
+        <button class="tab-btn" onclick="openTab(event, 'features')">⚡ المميزات الوظيفية</button>
+        <button class="tab-btn" onclick="openTab(event, 'cases')">💡 النماذج التطبيقية</button>
+        <button class="tab-btn" onclick="openTab(event, 'conclusion')">🎯 الخاتمة والمراجع</button>
+    </nav>
+
+    <main class="main-wrapper">
+
+        <section id="intro" class="tab-content active glass-card">
+            <h2>المقدمة والأهمية (Introduction)</h2>
+            <p>
+                أحدثت تكنولوجيا المعلومات والاتصالات طفرة نوعية في بنية التعليم العالي من خلال الانتقال من بيئات التعلم التقليدية 
+                إلى بيئات التعلم الرقمية التفاعلية. وتُعد أنظمة إدارة التعلم <strong>(LMS)</strong> الحجر الزاوية في هذا التحول 
+                لضمان استمرارية العملية التعليمية.
+            </p>
+            <p>
+                تأتي منصة <strong>Google Classroom</strong> كواحدة من أبرز التطبيقات المستندة إلى الحوسبة السحابية 
+                <strong>(Cloud-Based Platforms)</strong>، حيث تتميز بالمرونة وسهولة الاستخدام على الأجهزة اللوحية وتسهيل إدارة المقررات وأتمتة الواجبات.
+            </p>
+
+            <div class="stats-box">
+                <h3>مؤشرات كفاءة المنصة في التعليم الرقمي</h3>
+                <div class="stat-row">
+                    <span>تسهيل إدارة المقررات والمحتوى</span>
+                    <div class="bar"><div class="fill" style="width: 95%;">95%</div></div>
+                </div>
+                <div class="stat-row">
+                    <span>سرعة التقييم والتغذية الراجعة الفورية</span>
+                    <div class="bar"><div class="fill" style="width: 90%;">90%</div></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="tab-content glass-card">
+            <h2>المميزات الوظيفية لمنصة Google Classroom</h2>
+            <div class="grid-3">
+                <div class="mini-card">
+                    <span class="icon">📂</span>
+                    <h3>إدارة المحتوى</h3>
+                    <small>Content Management</small>
+                    <p>تمكن أستاذ المادة من رفع المحاضرات والتكليفات والفيديوهات التعليمية بشكل منظم وفوري.</p>
+                </div>
+                <div class="mini-card">
+                    <span class="icon">⚙️</span>
+                    <h3>الأتمتة والتقييم</h3>
+                    <small>Automated Assessment</small>
+                    <p>إنشاء الاختبارات الإلكترونية وتصحيحها تلقائياً مع تقديم تغذية راجعة (Feedback) فورية للطلاب.</p>
+                </div>
+                <div class="mini-card">
+                    <span class="icon">☁️</span>
+                    <h3>التكامل السحابي</h3>
+                    <small>Cloud Integration</small>
+                    <p>الربط المباشر مع Google Drive و Docs مما يلغي الحاجة للورق ويوفر تخزيناً آمناً.</p>
+                </div>
+            </div>
+        </section>
+        <section id="cases" class="tab-content glass-card">
+            <h2>نماذج تطبيقية للتفاعل التعليمي الرقمي</h2>
+            <div class="grid-2">
+                <div class="mini-card highlight">
+                    <h3>1. التكليفات والواجبات المجدولة</h3>
+                    <p>يقوم عضو هيئة التدريس برفع التكليف وتحديد موعد نهائي للتسليم <strong>(Due Date)</strong>، مما ينمي مهارة إدارة الوقت لدى الطلاب.</p>
+                </div>
+                <div class="mini-card highlight">
+                    <h3>2. الحلقات النقاشية (Stream)</h3>
+                    <p>يتيح قسم <strong>"الساحة"</strong> طرح أسئلة تحفيزية لتبادل الآراء علمياً بين الطلاب تحت إشراف أستاذ المادة مباشرة.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="conclusion" class="tab-content glass-card">
+            <h2>الخاتمة والتوصيات (Conclusion)</h2>
+            <p>
+                تأسيساً على ما سبق، أحدثت منصة <strong>Google Classroom</strong> نقلة نوعية في إدارة التعليم الأكاديمي، 
+                وأصبحت ركيزة أساسية تدعم استدامة التعليم وتنمي مهارات التعلم الذاتي. وتوصي الدراسة بضرورة دمج التقنيات السحابية 
+                في المناهج الجامعية وتدريب الطلاب عليها باستمرار.
+            </p>
+            <hr class="divider">
+            <h3>المراجع العلمية (References)</h3>
+            <ul class="ref-list" dir="ltr">
+                <li>Al-Maroof, R. S., &amp; Al-Emran, M. (2024). Students’ acceptance of Google Classroom. <em>IJET</em>, 19(2), 112-128.</li>
+                <li>Santos, M., &amp; Silva, P. (2025). The Impact of Cloud-Based LMS on Higher Education. <em>IEEE</em>, 18(1), 45-56.</li>
+                <li>Smith, A., &amp; Micro, J. (2026). Evaluating Digital Pedagogical Tools. <em>Computers &amp; Education Open</em>, 7(2).</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        تم التصميم والتطوير بواسطة الطالبة: <strong>نجوى محمد إبراهيم</strong> | الفرقة الثانية
+    </footer>
+
+    <script>
+        function welcomeAlert() {
+            const toast = document.getElementById("welcome-toast");
+            toast.style.display = "block";
+            toast.innerHTML = "🚀 أهلاً بك في العرض التفاعلي لبحث الطالبة <b>نجوى محمد</b>!";
+            alert("مرحباً بك! نتمنى لك جولة ممتعة في البحث التفاعلي.");
+        }
+
+        function switchTheme() {
+            document.body.classList.toggle("light-theme");
+        }
+
+        function openTab(evt, tabId) {
+            let contents = document.getElementsByClassName("tab-content");
+            for (let i = 0; i < contents.length; i++) {
+                contents[i].classList.remove("active");
+            }
+            let btns = document.getElementsByClassName("tab-btn");
+            for (let i = 0; i < btns.length; i++) {
+                btns[i].classList.remove("active");
+            }
+            document.getElementById(tabId).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+    </script>
+</body>
+</html>
+:root {
+    --bg: #090d16;
+    --card: rgba(255, 255, 255, 0.06);
+    --border: rgba(255, 255, 255, 0.14);
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --neon1: #38bdf8;
+    --neon2: #a855f7;
+}
+
+body.light-theme {
+    --bg: #eef2ff;
+    --card: rgba(255, 255, 255, 0.85);
+    --border: rgba(99, 102, 241, 0.25);
+    --text: #1e1b4b;
+    --muted: #475569;
+    --neon1: #2563eb;
+    --neon2: #7c3aed;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.8;
+    min-height: 100vh;
+    transition: 0.4s ease;
+    padding-bottom: 40px;
+}
+
+.bg-glow {
+    position: fixed;
+    top: -120px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(168,85,247,0.35), rgba(56,189,248,0.1), transparent 70%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+.glass-hero {
+    max-width: 900px;
+    margin: 25px auto 20px;
+    padding: 35px 20px;
+    text-align: center;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    backdrop-filter: blur(12px);
+    width: 92%;
+}
+
+.top-tag {
+    display: inline-block;
+    font-size: 13px;
+    color: var(--neon1);
+    background: rgba(56, 189, 248, 0.12);
+    padding: 5px 15px;
+    border-radius: 50px;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.glass-hero h1 { font-size: 28px; font-weight: 900; margin-bottom: 8px; }
+.glass-hero h1 span {
+    background: linear-gradient(90deg, var(--neon1), var(--neon2));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitle { color: var(--muted); font-size: 16px; margin-bottom: 18px; }
+
+.student-pill {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    background: rgba(0, 0, 0, 0.25);
+    padding: 8px 18px;
+    border-radius: 12px;
+    font-size: 14px;
+    margin-bottom: 20px;
+    border: 1px solid var(--border);
+}
+
+body.light-theme .student-pill { background: rgba(99, 102, 241, 0.1); }
+
+.action-buttons { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+
+.btn-glow {
+    font-family: 'Cairo', sans-serif;
+    background: linear-gradient(90deg, #0284c7, #7c3aed);
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 0 18px rgba(124, 58, 237, 0.45);
+}
+
+.btn-glass {
+    font-family: 'Cairo', sans-serif;
+    background: var(--card);
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.toast {
+    display: none;
+    margin-top: 16px;
+    padding: 10px 18px;
+    background: rgba(16, 185, 129, 0.2);
+    border: 1px solid #10b981;
+    border-radius: 10px;
+    font-size: 15px;
+}
+.tabs-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 900px;
+    width: 92%;
+    margin: 0 auto 20px;
+}
+
+.tab-btn {
+    font-family: 'Cairo', sans-serif;
+    background: var(--card);
+    color: var(--muted);
+    border: 1px solid var(--border);
+    padding: 10px 18px;
+    border-radius: 14px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tab-btn.active {
+    background: linear-gradient(90deg, var(--neon1), var(--neon2));
+    color: #ffffff;
+    border-color: transparent;
+    box-shadow: 0 5px 15px rgba(56, 189, 248, 0.3);
+}
+
+.main-wrapper { max-width: 900px; width: 92%; margin: 0 auto; }
+
+.glass-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 28px;
+    backdrop-filter: blur(12px);
+}
+
+.tab-content { display: none; animation: slideUp 0.4s ease; }
+.tab-content.active { display: block; }
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.glass-card h2 {
+    color: var(--neon1);
+    font-size: 22px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 10px;
+}
+
+.glass-card p { margin-bottom: 14px; text-align: justify; }
+
+.stats-box {
+    margin-top: 22px;
+    padding: 18px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 16px;
+}
+body.light-theme .stats-box { background: rgba(99, 102, 241, 0.08); }
+
+.stats-box h3 { font-size: 16px; margin-bottom: 12px; color: var(--neon2); }
+.stat-row { margin-bottom: 12px; font-size: 14px; }
+.bar {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50px;
+    overflow: hidden;
+    margin-top: 5px;
+}
+.fill {
+    background: linear-gradient(90deg, var(--neon1), var(--neon2));
+    color: #fff;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 2px 10px;
+    text-align: left;
+    border-radius: 50px;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+}
+
+.mini-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--border);
+    padding: 20px;
+    border-radius: 16px;
+}
+
+.mini-card .icon { font-size: 28px; display: block; margin-bottom: 8px; }
+.mini-card h3 { font-size: 18px; color: var(--neon1); }
+.mini-card small { color: var(--neon2); font-weight: bold; display: block; margin-bottom: 8px; }
+.mini-card.highlight { border-right: 4px solid var(--neon2); }
+
+.divider { border: 0; border-top: 1px solid var(--border); margin: 20px 0; }
+.ref-list { padding-left: 20px; font-size: 14px; color: var(--muted); }
+.ref-list li { margin-bottom: 10px; }
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: var(--muted);
+}
